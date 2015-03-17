@@ -28,6 +28,6 @@ To find employee **110183** who is the manager for the department **d003** the f
 session.find(deptMan.DepartmentManager, {dept_no:'d003',emp_no:'110183'}, onFind);
 ```
 
-The key is formatting the keys like this: {dept_no:'d003',emp_no:'110183'}
+The trick is formatting the keys like this: {dept_no:'d003',emp_no:'110183'}
 
 Or rather {column1Name:'Value1',Column2Name,'Value2'}
